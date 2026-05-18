@@ -810,3 +810,17 @@ Exception: 数据传输失败
 Exception: 横断面数据不足，需要至少到C13:D13
 [2026-05-18 11:26:27] [ERROR] 生成图形失败: Z7.xlsx
 Exception: 数据传输失败
+[2026-05-18 15:51:45] [ERROR] 转换横断面失败: B299.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:45] [ERROR] 转换横断面失败: B301.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:47] [ERROR] 转换横断面失败: Q13.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:47] [ERROR] 转换横断面失败: Q21.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:47] [ERROR] 转换横断面失败: Q22.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:47] [ERROR] 转换横断面失败: Q27.csv
+Exception: 无法找到ZJ或YJ点
+[2026-05-18 15:51:47] [ERROR] 转换横断面失败: Q28.csv
+Exception: 无法找到ZJ或YJ点

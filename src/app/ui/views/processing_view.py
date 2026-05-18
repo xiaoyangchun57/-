@@ -240,3 +240,6 @@ class ProcessingView(BaseView):
     def set_paths(self, output_dir, template_dir):
         self.output_dir = output_dir
         self.template_dir = template_dir
+    
+    def set_default_template(self, template_path):
+        self.template_dir = os.path.dirname(template_path)

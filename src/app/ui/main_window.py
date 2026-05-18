@@ -1,12 +1,14 @@
 from PySide6.QtWidgets import (QMainWindow, QFrame, QVBoxLayout, QHBoxLayout, 
                                QStackedWidget, QLabel, QStatusBar)
 from PySide6.QtCore import Qt, Slot
+import os
 from .styles import StyleManager
 from .widgets import NavButton
 from .views.settings_view import SettingsView
 from .views.conversion_view import ConversionView
 from .views.processing_view import ProcessingView
 from .views.check_view import CheckView
+from .views.mapping_view import MappingView
 from ..config import DEFAULT_DATA_DIR, DEFAULT_OUTPUT_DIR, DEFAULT_TEMPLATE_DIR
 
 
@@ -14,7 +16,7 @@ class MainWindow(QMainWindow):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setWindowTitle("断面数据处理系统")
-        self.setGeometry(100, 100, 1000, 700)
+        self.setGeometry(100, 100, 1100, 750)
         
         self.data_dir = DEFAULT_DATA_DIR
         self.output_dir = DEFAULT_OUTPUT_DIR
@@ -88,6 +90,11 @@ class MainWindow(QMainWindow):
         nav_layout.addWidget(self.check_button)
         self.nav_buttons.append(self.check_button)
         
+        self.mapping_button = NavButton("模板映射")
+        self.mapping_button.clicked.connect(lambda: self._switch_view(4))
+        nav_layout.addWidget(self.mapping_button)
+        self.nav_buttons.append(self.mapping_button)
+        
         sidebar_layout.addWidget(nav_frame)
         sidebar_layout.addStretch()
         
@@ -115,6 +122,9 @@ class MainWindow(QMainWindow):
         
         self.check_view = CheckView(output_dir=self.output_dir)
         self.content_stack.addWidget(self.check_view)
+        
+        self.mapping_view = MappingView()
+        self.content_stack.addWidget(self.mapping_view)
         
         self.main_layout.addWidget(self.content_stack)
     

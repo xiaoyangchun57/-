@@ -1,0 +1,271 @@
+{
+  "id": "20260518_170209",
+  "name": "11",
+  "description": "11",
+  "template_file": "E:\\杂七杂八\\trea项目\\xiang\\src\\app\\ui\\views\\..\\..\\versions\\20260518_170209\\template.xlsx",
+  "created_at": "2026-05-18T17:02:10.156683",
+  "headers": [
+    {
+      "row": 1,
+      "col": "A",
+      "col_num": 1,
+      "label": "沟道横断面测量成果表",
+      "key": "沟道横断面测量成果表",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 2,
+      "col": "A",
+      "col_num": 1,
+      "label": "1.所在位置",
+      "key": "1.所在位置",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 2,
+      "col": "D",
+      "col_num": 4,
+      "label": "2.行政区划代码",
+      "key": "2.行政区划代码",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 3,
+      "col": "A",
+      "col_num": 1,
+      "label": "3.所在沟道",
+      "key": "3.所在沟道",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 3,
+      "col": "D",
+      "col_num": 4,
+      "label": "4.河流代码",
+      "key": "4.河流代码",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 4,
+      "col": "A",
+      "col_num": 1,
+      "label": "5.断面名称",
+      "key": "5.断面名称",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 4,
+      "col": "D",
+      "col_num": 4,
+      "label": "6.断面标识",
+      "key": "6.断面标识",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 5,
+      "col": "A",
+      "col_num": 1,
+      "label": "7.断面类别",
+      "key": "7.断面类别",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 5,
+      "col": "D",
+      "col_num": 4,
+      "label": "8.断面形态",
+      "key": "8.断面形态",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 5,
+      "col": "E",
+      "col_num": 5,
+      "label": "复合型",
+      "key": "复合型",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 6,
+      "col": "A",
+      "col_num": 1,
+      "label": "9.是否跨县",
+      "key": "9.是否跨县",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 6,
+      "col": "B",
+      "col_num": 2,
+      "label": "否",
+      "key": "否",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 6,
+      "col": "D",
+      "col_num": 4,
+      "label": "10.河床底质",
+      "key": "10.河床底质",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 7,
+      "col": "A",
+      "col_num": 1,
+      "label": "11.测量方法",
+      "key": "11.测量方法",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 7,
+      "col": "B",
+      "col_num": 2,
+      "label": "GNSS RTK测量法",
+      "key": "gnss_rtk测量法",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 7,
+      "col": "D",
+      "col_num": 4,
+      "label": "12.基点高程(m)",
+      "key": "12.基点高程_m",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 8,
+      "col": "A",
+      "col_num": 1,
+      "label": "13.基点经度(°)",
+      "key": "13.基点经度_°",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 8,
+      "col": "D",
+      "col_num": 4,
+      "label": "14.基点纬度(°)",
+      "key": "14.基点纬度_°",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 9,
+      "col": "A",
+      "col_num": 1,
+      "label": "15.断面方位角(°)",
+      "key": "15.断面方位角_°",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 9,
+      "col": "D",
+      "col_num": 4,
+      "label": "16.历史最高水位(m)",
+      "key": "16.历史最高水位_m",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 10,
+      "col": "A",
+      "col_num": 1,
+      "label": "17.成灾水位(m)",
+      "key": "17.成灾水位_m",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 11,
+      "col": "A",
+      "col_num": 1,
+      "label": "断面特征点",
+      "key": "断面特征点",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "A",
+      "col_num": 1,
+      "label": "垂线号",
+      "key": "垂线号",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "B",
+      "col_num": 2,
+      "label": "断面特征点描述",
+      "key": "断面特征点描述",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "C",
+      "col_num": 3,
+      "label": "17.起点距(m)",
+      "key": "17.起点距_m",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "D",
+      "col_num": 4,
+      "label": "18.高程(m)",
+      "key": "18.高程_m",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "E",
+      "col_num": 5,
+      "label": "19.经度(°)",
+      "key": "19.经度_°",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "F",
+      "col_num": 6,
+      "label": "20.纬度(°)",
+      "key": "20.纬度_°",
+      "mapped": false,
+      "description": ""
+    },
+    {
+      "row": 12,
+      "col": "G",
+      "col_num": 7,
+      "label": "21.糙率",
+      "key": "21.糙率",
+      "mapped": false,
+      "description": ""
+    }
+  ],
+  "is_active": true
+}

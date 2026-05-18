@@ -270,4 +270,114 @@ class StyleManager:
                 color: {StyleManager.TEXT_SECONDARY};
                 font-size: 12px;
             }}
+            
+            QTableWidget {{
+                background-color: {StyleManager.BG_INPUT};
+                border: 1px solid {StyleManager.BORDER_COLOR};
+                border-radius: {StyleManager.BORDER_RADIUS};
+                color: {StyleManager.TEXT_PRIMARY};
+                gridline-color: {StyleManager.BORDER_COLOR};
+            }}
+            
+            QTableWidget::item {{
+                padding: 8px 12px;
+                border-bottom: 1px solid {StyleManager.BORDER_COLOR};
+            }}
+            
+            QTableWidget::item:hover {{
+                background-color: {StyleManager.BG_HOVER};
+            }}
+            
+            QTableWidget::item:selected {{
+                background-color: {StyleManager.PRIMARY_COLOR};
+                color: {StyleManager.TEXT_PRIMARY};
+            }}
+            
+            QTableWidget::header {{
+                background-color: {StyleManager.BG_CARD};
+            }}
+            
+            QTableWidget::horizontalHeader {{
+                background-color: {StyleManager.BG_CARD};
+                border-bottom: 1px solid {StyleManager.BORDER_COLOR};
+            }}
+            
+            QTableWidget::horizontalHeader::section {{
+                background-color: {StyleManager.BG_CARD};
+                color: {StyleManager.TEXT_SECONDARY};
+                padding: 10px 12px;
+                border: none;
+                border-bottom: 1px solid {StyleManager.BORDER_COLOR};
+                font-size: 13px;
+                font-weight: 500;
+            }}
+            
+            QTableWidget::verticalHeader::section {{
+                background-color: {StyleManager.BG_CARD};
+                color: {StyleManager.TEXT_SECONDARY};
+                padding: 8px;
+                border-right: 1px solid {StyleManager.BORDER_COLOR};
+                font-size: 12px;
+            }}
+            
+            QComboBox {{
+                background-color: {StyleManager.BG_INPUT};
+                border: 1px solid {StyleManager.BORDER_COLOR};
+                border-radius: {StyleManager.BORDER_RADIUS};
+                padding: 8px 12px;
+                color: {StyleManager.TEXT_PRIMARY};
+                font-size: 14px;
+                min-width: 120px;
+            }}
+            
+            QComboBox:hover {{
+                border-color: {StyleManager.BORDER_COLOR};
+            }}
+            
+            QComboBox:focus {{
+                border-color: {StyleManager.PRIMARY_COLOR};
+                outline: none;
+            }}
+            
+            QComboBox::drop-down {{
+                background-color: {StyleManager.BG_CARD};
+                border: none;
+                border-left: 1px solid {StyleManager.BORDER_COLOR};
+                width: 24px;
+                border-radius: 0 {StyleManager.BORDER_RADIUS} {StyleManager.BORDER_RADIUS} 0;
+            }}
+            
+            QComboBox::down-arrow {{
+                image: none;
+                border: 4px solid transparent;
+                border-top-color: {StyleManager.TEXT_SECONDARY};
+                margin-bottom: 2px;
+            }}
+            
+            QComboBox QAbstractItemView {{
+                background-color: {StyleManager.BG_CARD};
+                border: 1px solid {StyleManager.BORDER_COLOR};
+                border-radius: {StyleManager.BORDER_RADIUS};
+                color: {StyleManager.TEXT_PRIMARY};
+                selection-background-color: {StyleManager.PRIMARY_COLOR};
+            }}
+            
+            QSplitter {{
+                background-color: {StyleManager.BG_DARK};
+            }}
+            
+            QSplitter::handle {{
+                background-color: {StyleManager.BORDER_COLOR};
+                width: 3px;
+                margin: 0 4px;
+                border-radius: 2px;
+            }}
+            
+            QSplitter::handle:hover {{
+                background-color: {StyleManager.TEXT_MUTED};
+            }}
+            
+            QFrame {{
+                background-color: {StyleManager.BG_DARK};
+            }}
         """

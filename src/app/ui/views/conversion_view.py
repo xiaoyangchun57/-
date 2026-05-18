@@ -170,3 +170,6 @@ class ConversionView(BaseView):
         self.output_dir = output_dir
         self.template_dir = template_dir
         self.path_label.setText(f"源目录: {data_dir}")
+    
+    def set_default_template(self, template_path):
+        self.template_dir = os.path.dirname(template_path)
